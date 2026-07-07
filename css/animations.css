@@ -1,0 +1,91 @@
+.fade-up{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:.8s;
+
+}
+
+.fade-up.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* Floating thumbnail animation */
+
+@keyframes float1{
+
+    0%,100%{
+
+        transform:translateY(0) rotate(8deg);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px) rotate(8deg);
+
+    }
+
+}
+
+@keyframes float2{
+
+    0%,100%{
+
+        transform:translateY(0) rotate(-5deg);
+
+    }
+
+    50%{
+
+        transform:translateY(-16px) rotate(-5deg);
+
+    }
+
+}
+
+@keyframes float3{
+
+    0%,100%{
+
+        transform:translateY(0) rotate(6deg);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px) rotate(6deg);
+
+    }
+
+}
+
+.thumb-1{
+
+    animation:float1 6s ease-in-out infinite;
+
+}
+
+.thumb-2{
+
+    animation:float2 5s ease-in-out infinite;
+
+}
+
+.thumb-3{
+
+    animation:float3 7s ease-in-out infinite;
+
+}
+
+.reel-thumb{
+
+    animation:float3 7s ease-in-out infinite;
+
+}
